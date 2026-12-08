@@ -83,7 +83,7 @@ sudo chown root:root /etc/NetworkManager/dispatcher.d/04-CaptivePortal.sh
 ```
 
 NetworkManager runs dispatcher scripts as root. The `04-` prefix controls ordering
-relative to other dispatcher scripts.
+relative to other dispatcher scripts. I don't know how much this actually matters, if at all.
 
 ## Configuration
 
