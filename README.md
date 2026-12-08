@@ -128,8 +128,8 @@ All are optional.
 NetworkManager runs dispatcher scripts as root, and they inherit the environment of
 the NetworkManager **daemon** (a systemd service) — not your login shell. As a
 result, setting these in `~/.bashrc`, `~/.profile`, `/etc/profile.d/*`, or
-`/etc/environment` will **not** reach the script. There are two practical ways to
-change them.
+`/etc/environment` will **not** reach the script. Although there should not be any
+greatly compelling reason to do so, there are two practical ways to change them.
 
 **1. Edit the defaults in the script.** The script reads each value as
 `${VAR:-default}`, so changing the default (or adding an explicit assignment above
