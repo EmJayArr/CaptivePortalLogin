@@ -49,7 +49,7 @@ optional settings, and troubleshooting.
 - A testing mode for running the script manually.
 
 ## Full Disclosure - LLMs were used
-In an effort to learn and practice using AI tools as well as create something that might be useful, LLMs were used to:
+In an effort to learn and practice using AI tools as well as create something that might be useful, LLMs were used for the following:
 - Catch my typos/errors
 - Line completion suggestions to save my fingers (with mild to moderate success)
 - Write most of the README file and some of the commented explanatory information (because I couldn't be bothered)
