@@ -1,0 +1,22 @@
+# Credentials and local configuration (may contain secrets)
+*.conf
+
+# Legacy script versions
+legacy/
+
+# Log output
+*.log
+captive_portal_*.txt
+captive_portal_*.lock
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
