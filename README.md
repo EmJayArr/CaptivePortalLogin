@@ -8,6 +8,8 @@ detects the captive portal, submits the stored credentials, walks through the Ci
 Central Web Authentication (CWA) flow, and verifies that network access was granted
 — all without a browser.
 
+I designed (read: put way too much time into) this script for one particular network I have to use fairly often, but I imagine it may potentially be helpful for others.
+
 ## TL;DR
 
 Minimum steps to get it working:
@@ -45,6 +47,14 @@ optional settings, and troubleshooting.
   fallback.
 - Detailed event logging plus optional full HTTP request/response logging.
 - A testing mode for running the script manually.
+
+## Full Disclosure - LLMs were used
+In an effort to learn and practice using AI tools as well as create something that might be useful, LLMs were used to:
+- Catch my typos/errors
+- Line completion suggestions to save my fingers (with mild to moderate success)
+- Write most of the README file and some of the commented explanatory information (because I couldn't be bothered)
+- Make suggestions for improvements that might help others use this (file lock, streamlined logging, decide on JSON format for the config file...)
+Essentially, anything that would make this helpful for other people to use after I got it working myself was assisted by LLM tools. Hopefully this script is now useful for anyone who doesn't live in my brain.
 
 ## Requirements
 
@@ -91,7 +101,7 @@ usually the SSID. Any network missing a username or password is ignored with a
 warning.
 
 If the config file is missing, unreadable, or empty, the script falls back to the
-built-in default credentials (`CH-GUEST` / `visitor07` / `31nm26`) and logs a
+built-in default credentials and logs a
 warning.
 
 ## Environment variables
