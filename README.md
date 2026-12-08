@@ -8,7 +8,8 @@ detects the captive portal, submits the stored credentials, walks through the Ci
 Central Web Authentication (CWA) flow, and verifies that network access was granted
 — all without a browser.
 
-I designed (read: put way too much time into) this script for one particular network I have to use fairly often, but I imagine it may potentially be helpful for others.
+I designed (read: put way too much time into) this script for one particular network 
+I have to use fairly often, but I imagine it may potentially be helpful to others.
 
 ## TL;DR
 
@@ -49,20 +50,26 @@ optional settings, and troubleshooting.
 - A testing mode for running the script manually.
 
 ## Full Disclosure - LLMs were used
-In an effort to learn and practice using AI tools as well as create something that might be useful, LLMs were used for the following:
+In an effort to learn and practice using AI tools as well as create something that 
+might be useful, LLMs were used for the following:
 - Catch my typos/errors
 - Line completion suggestions to save my fingers (with mild to moderate success)
-- Write most of the README file and some of the commented explanatory information (because I couldn't be bothered)
-- Make suggestions for improvements that might help others use this (file lock, streamlined logging, decide on JSON format for the config file...)
-Essentially, anything that would make this helpful for other people to use after I got it working myself was assisted by LLM tools. Hopefully this script is now useful for anyone who doesn't live in my brain.
+- Write most of the README file and some of the commented explanatory information
+  (because I couldn't be bothered)
+- Make suggestions for improvements that might help others use this (file lock,
+  streamlined logging, decide on JSON format for the config file...)
+Essentially, anything that would make this helpful for other people to use after I
+got it working myself was assisted by LLM tools. Hopefully this script is now useful
+for anyone who doesn't live in my brain.
 
 ## Requirements
 
 - Linux with NetworkManager.
 - `bash`.
 - `curl`.
-- GNU `grep` with PCRE support (`grep -P`). This is standard on Linux but not on
-  busybox or macOS `grep`.
+- GNU `grep` with PCRE support (`grep -P`). This is standard on many Linux distros but
+  not with busybox or macOS `grep`. In the latter cases, you almost certainly aren't using
+  NetworkManager though.
 - `flock` (optional). If present, it is used to prevent concurrent login attempts
   for the same network; if absent, the script proceeds without a lock.
 
@@ -80,7 +87,8 @@ relative to other dispatcher scripts.
 
 ## Configuration
 
-Credentials can live in a separate file, but there are variables set in the script that will be used in the absence of this file. By default the script reads
+Credentials can live in a separate file, but there are variables set in the script that 
+will be used in the absence of this file. By default the script reads
 `/etc/NetworkManager/captive-portal-networks.conf`:
 
 ```sh
@@ -211,7 +219,7 @@ Files are created with `umask 077` because they contain session tokens.
 
 If the NetworkManager runtime/environment variables are not set, the script enters
 testing mode: it fills in placeholder values and logs `***TESTING MODE ACTIVE***`.
-You can then run it directly:
+This was primarily for early development purposes, but you can run it directly:
 
 ```sh
 ./04-CaptivePortal.sh
